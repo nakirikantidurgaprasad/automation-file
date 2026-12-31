@@ -3,8 +3,8 @@ name: Demo
 on:
   push:
    branches:
-     -main
-
+     - main
+     
  jobs:
   say-hello:
    run-on: windows-last
