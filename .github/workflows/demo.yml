@@ -1,0 +1,19 @@
+name:Hello world Demo concurrency: 
+
+on:
+ push:
+   branches:
+    -main
+
+ jobs:
+ say-hello:
+ run-on: windows-last
+ steps: windows-latest
+ step: 
+ - name: checkout code
+   uses: action/chechout@v3
+
+   -name: print Hello world
+   run: echo "Hello world"
+ 
+ 
