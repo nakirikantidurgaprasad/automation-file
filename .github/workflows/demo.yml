@@ -1,9 +1,9 @@
-name:Hello world Demo
+name: Demo
 
 on:
- push:
+  push:
    branches:
-    -main
+     -main
 
  jobs:
   say-hello:
