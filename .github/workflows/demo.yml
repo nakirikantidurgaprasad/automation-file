@@ -1,4 +1,4 @@
-name:Hello world Demo concurrency: 
+name:Hello world Demo
 
 on:
  push:
